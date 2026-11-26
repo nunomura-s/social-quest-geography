@@ -24,7 +24,7 @@
     storageRemove(FAIL_KEY);storageRemove(LOCK_KEY);
     if(timer){clearInterval(timer);timer=null}
     const target=new URLSearchParams(location.search).get('return');
-    if(target && /^(geography|history)\/index\.html(?:[?#].*)?$/.test(target)){location.replace(new URL(target,location.href).href);}
+    if(target && /^(?:(geography|history)\/index\.html|winter\.html)(?:[?#].*)?$/.test(target)){location.replace(new URL(target,location.href).href);}
   }
   function lockedUntil(){return Number(storageGet(LOCK_KEY)||0)}
   function setControls(disabled){input.disabled=disabled;submit.disabled=disabled;toggle.disabled=disabled}

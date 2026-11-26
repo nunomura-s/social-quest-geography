@@ -1765,7 +1765,8 @@ if(startupPetGrowthEvents.length){
 </script>
 <script src="review-adapter.js"></script>
 <script src="../weak-adapter.js"></script>
-<script>if(!openRequestedWeak())openRequestedReview();</script>
+<script>if(!new URLSearchParams(location.search).has("winter") && !openRequestedWeak())openRequestedReview();</script>
+<script src="../winter-config.js"></script><script src="../winter-core.js"></script><script src="../winter-adapter.js"></script>
 <script src="../characters.js"></script><script src="../growth-notice.js"></script>
 </body>
 </html>
